@@ -30,4 +30,4 @@ Arduino IDE with the ESP32 board package (`ESP32C3 Dev Module`) and the `U8g2` l
 
 ## License
 
-Choose a license (for example MIT) before publishing.
+MIT, see the LICENSE file.
