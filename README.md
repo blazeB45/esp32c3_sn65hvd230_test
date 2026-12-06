@@ -1,5 +1,7 @@
 # ESP32-C3 + SN65HVD230 CAN test
 
+> **Full write-up:** [ESP32-C3 and SN65HVD230 CAN module: why the Huawei R4850G2 did not answer, and how to test your module](https://esp32-lab.techmediaconsulting.com/projects/esp32-c3-sn65hvd230-can-test/) on ESP32 Lab: what to check, and why a defective module is easy to miss.
+
 First attempt at a Huawei R4850G2 controller: the ESP32-C3's built-in CAN controller (TWAI) with an SN65HVD230 transceiver module. The PSU did not react in my setup and the modules turned out to be defective; the working version uses an MCP2515 module instead.
 
 The sketch is kept as a test and a starting point. It starts the driver in `TWAI_MODE_NO_ACK`, so the ESP32 can transmit without any other node on the bus. With a real PSU, switch to `TWAI_MODE_NORMAL`.
@@ -31,3 +33,10 @@ Arduino IDE with the ESP32 board package (`ESP32C3 Dev Module`) and the `U8g2` l
 ## License
 
 MIT, see the LICENSE file.
+
+## More from ESP32 Lab
+
+- [Testing an MCP2515 CAN module with an ESP32-C3: SPI check, loopback and listen-only](https://esp32-lab.techmediaconsulting.com/projects/mcp2515-esp32-c3-test/)
+- [Control a Huawei R4850G2 power supply over CAN with an ESP32-C3 and MCP2515](https://esp32-lab.techmediaconsulting.com/projects/r4850g2-can-controller/)
+
+All projects: <https://esp32-lab.techmediaconsulting.com/>
